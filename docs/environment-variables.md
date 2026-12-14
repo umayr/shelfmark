@@ -315,6 +315,8 @@ Consecutive failed Tor watchdog probes before the container is reset. 2 tolerate
 | `AUDIOBOOKSHELF_URL` | Base URL reachable from the Shelfmark container (not the public URL). Often the host LAN IP, e.g. http://10.0.0.91:13378. | string | _none_ |
 | `AUDIOBOOKSHELF_TOKEN` | API token from Audiobookshelf (Settings > Users > your user > API Token). | string (secret) | _none_ |
 | `AUDIOBOOKSHELF_LIBRARY_IDS` | Comma-separated library IDs to check. Leave blank for all book libraries. | string | _none_ |
+| `LIBRARY_CHECK_GRIMMORY_ENABLED` | Ask your Grimmory server which ebooks you already own, so synced and automatic downloads skip them. Uses the Grimmory URL, username and password from Downloads > Grimmory. Read only, nothing is written to Grimmory. | boolean | `false` |
+| `GRIMMORY_LIBRARY_IDS` | Comma-separated library IDs to check. Leave blank for all libraries. | string | _none_ |
 | `SUPPORTED_FORMATS` | Book formats to include in search results. ZIP/RAR archives are extracted automatically and book files are used if found. | string (comma-separated) | `epub,mobi,azw3,fb2,djvu,cbz,cbr` |
 | `SUPPORTED_AUDIOBOOK_FORMATS` | Audiobook formats to include in search results. ZIP/RAR archives are extracted automatically and audiobook files are used if found. | string (comma-separated) | `m4b,mp3,m4a,mp4,flac,ogg,wma,aac,wav,opus,zip,rar` |
 
@@ -398,6 +400,24 @@ API token from Audiobookshelf (Settings > Users > your user > API Token).
 **Audiobookshelf Library IDs (optional)**
 
 Comma-separated library IDs to check. Leave blank for all book libraries.
+
+- **Type:** string
+- **Default:** _none_
+
+#### `LIBRARY_CHECK_GRIMMORY_ENABLED`
+
+**Mark books already in your Grimmory library**
+
+Ask your Grimmory server which ebooks you already own, so synced and automatic downloads skip them. Uses the Grimmory URL, username and password from Downloads > Grimmory. Read only, nothing is written to Grimmory.
+
+- **Type:** boolean
+- **Default:** `false`
+
+#### `GRIMMORY_LIBRARY_IDS`
+
+**Grimmory Library IDs (optional)**
+
+Comma-separated library IDs to check. Leave blank for all libraries.
 
 - **Type:** string
 - **Default:** _none_

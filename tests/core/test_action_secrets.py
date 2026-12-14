@@ -593,6 +593,9 @@ ACTIONS_WITHOUT_SECRETS: dict[tuple[str, str], str] = {
     ("general", "test_calibre_library"): (
         "reads the Calibre database path; the tab's token belongs to the Audiobookshelf test"
     ),
+    ("general", "test_grimmory_library"): (
+        "signs in with the saved Grimmory login from the Downloads tab and ignores form values for it"
+    ),
     ("downloads", "test_destination"): "checks that the books folder is writable; sends no secret",
     ("downloads", "test_destination_audiobook"): (
         "checks that the audiobook folder is writable; sends no secret"
